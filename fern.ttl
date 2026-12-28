@@ -1,0 +1,336 @@
+@prefix f: <urn:fern:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+f:AcademicConcern a rdfs:Class ;
+    rdfs:subClassOf f:StudentConcern .
+
+f:GuidanceDocument a rdfs:Class ;
+    rdfs:subClassOf f:SupportResource .
+
+f:ReferralService a rdfs:Class ;
+    rdfs:subClassOf f:SupportResource .
+
+f:StudentConcern a rdfs:Class .
+
+f:SupportResource a rdfs:Class .
+
+f:Turn a rdfs:Class .
+
+f:WellbeingConcern a rdfs:Class ;
+    rdfs:subClassOf f:StudentConcern .
+
+f:alias a rdf:Property .
+
+f:appliesTo a rdf:Property .
+
+f:description a rdf:Property .
+
+f:eligibility a rdf:Property .
+
+f:hasConcern a rdf:Property ;
+    rdfs:domain f:Turn ;
+    rdfs:range f:StudentConcern .
+
+f:precedes a rdf:Property .
+
+f:recommendsResource a rdf:Property ;
+    rdfs:domain f:GuidanceDocument ;
+    rdfs:range f:ReferralService .
+
+f:referIfPersistent a rdf:Property .
+
+f:requiresReferral a rdf:Property ;
+    rdfs:domain f:StudentConcern ;
+    rdfs:range f:ReferralService .
+
+f:source a rdf:Property .
+
+f:supportedBy a rdf:Property ;
+    rdfs:domain f:StudentConcern ;
+    rdfs:range f:GuidanceDocument .
+
+f:title a rdf:Property .
+
+f:A a f:GuidanceDocument ;
+    f:appliesTo f:Degree ;
+    f:description "An advisor can check how transfer credits apply and whether you meet graduation requirements.",
+        "Ask your faculty's academic advisor to review course choices against degree requirements." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:AcademicAdvising ;
+    f:source <https://students.ubc.ca/enrolment/academic-learning-resources/academic-advising/> ;
+    f:title "Academic advising" .
+
+f:Absence a f:AcademicConcern ;
+    f:alias "absent",
+        "concession",
+        "miss a final",
+        "miss my exam",
+        "missed a midterm",
+        "missed an exam",
+        "missed my exam",
+        "missed my final",
+        "sick on exam",
+        "skip a test",
+        "too ill" ;
+    f:precedes f:Planning,
+        f:Revision,
+        f:Stress ;
+    f:supportedBy f:B .
+
+f:Access a f:AcademicConcern ;
+    f:alias "accessibility",
+        "accommodation",
+        "disabil",
+        "extra time",
+        "ongoing condition",
+        "short term injury",
+        "temporary injury" ;
+    f:precedes f:Revision ;
+    f:supportedBy f:J .
+
+f:B a f:GuidanceDocument ;
+    f:appliesTo f:Absence ;
+    f:description "Ask whether you qualify for an academic concession. Approval is not automatic.",
+        "If illness kept you from an exam, contact your academic advising office as soon as possible." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:AcademicAdvising ;
+    f:source <https://students.ubc.ca/new-to-ubc/introduction-ubc-classes/> ;
+    f:title "Introduction to UBC classes" .
+
+f:C a f:GuidanceDocument ;
+    f:appliesTo f:Planning ;
+    f:description "Divide a large project into smaller steps and set a target date for each step.",
+        "List the deadlines coming up in the next week and give each task a place in your daily plan." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:source <https://learningcommons.ubc.ca/the-ultimate-guide-to-time-management-part-2/> ;
+    f:title "Time management tips" .
+
+f:Campuslife a f:ReferralService ;
+    f:title "Campus life" .
+
+f:CentreforAccessibility a f:ReferralService ;
+    f:title "Centre for Accessibility" .
+
+f:D a f:GuidanceDocument ;
+    f:appliesTo f:Revision ;
+    f:description "Schedule study sessions for the time of day when you can concentrate best.",
+        "Try a practice exam to find gaps in your knowledge and focus revision on those topics." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:source <https://learningcommons.ubc.ca/files/2022/08/Preparing-for-Exams.pdf> ;
+    f:title "Preparing for exams" .
+
+f:E a f:GuidanceDocument ;
+    f:appliesTo f:Stress ;
+    f:description "If stress persists and disrupts everyday life, talk with a health professional.",
+        "Try a short pause for slow breathing and recall what helped in a similar situation." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:source <https://students.ubc.ca/health/wellness-resources/understanding-stress/> ;
+    f:title "Understanding stress" .
+
+f:EnrolmentServices a f:ReferralService ;
+    f:title "Enrolment Services" .
+
+f:F a f:GuidanceDocument ;
+    f:appliesTo f:Belonging ;
+    f:description "Explore AMS student clubs to meet other students who share an interest.",
+        "First-year students living off campus can connect with peers through UBC Collegia." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:Campuslife ;
+    f:source <https://students.ubc.ca/campus-life/> ;
+    f:title "Campus life" .
+
+f:Finances a f:AcademicConcern ;
+    f:alias "afford",
+        "budget",
+        "fees",
+        "financ",
+        "financially broke",
+        "funding",
+        "money",
+        "tuition" ;
+    f:precedes f:Degree ;
+    f:supportedBy f:H .
+
+f:G a f:GuidanceDocument ;
+    f:appliesTo f:Counselling ;
+    f:description "Contact Student Health and Wellbeing to discuss counselling options at UBC Vancouver.",
+        "For an appointment, call the Welcome Desk during opening hours or visit it in person." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:StudentHealthandWellbeing ;
+    f:source <https://students.ubc.ca/health/mental-health-care-ubc/> ;
+    f:title "Mental health care at UBC" .
+
+f:H a f:GuidanceDocument ;
+    f:appliesTo f:Finances ;
+    f:description "If you have no assigned advisor, you can still contact Enrolment Services for help.",
+        "Undergraduates in degree programs can ask an Enrolment Services Advisor about finances." ;
+    f:eligibility "Degree students" ;
+    f:recommendsResource f:EnrolmentServices ;
+    f:source <https://students.ubc.ca/about-student-services/enrolment-services-advisors/> ;
+    f:title "Enrolment Services Advisors" .
+
+f:I a f:GuidanceDocument ;
+    f:appliesTo f:Urgent ;
+    f:description "Elsewhere, contact local emergency services. Ask someone you trust to stay with you.",
+        "In Vancouver, call 911 now for immediate danger or go to the nearest emergency department." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:Emergencyservices ;
+    f:source <https://students.ubc.ca/about-student-services/> ;
+    f:title "About Student Services" .
+
+f:J a f:GuidanceDocument ;
+    f:appliesTo f:Access ;
+    f:description "An Accessibility Advisor determines eligibility. For a short-term injury, ask Academic Advising.",
+        "For a disability or lasting condition, register with the Centre for Accessibility." ;
+    f:eligibility "Disability or ongoing condition" ;
+    f:recommendsResource f:CentreforAccessibility ;
+    f:source <https://students.ubc.ca/enrolment/academic-learning-resources/academic-accommodations-disabilities/> ;
+    f:title "Academic accommodations" .
+
+f:K a f:GuidanceDocument ;
+    f:appliesTo f:Peer ;
+    f:description "Peers at the Wellness Centre explain wellbeing resources. Check the page before visiting.",
+        "You can submit a question online. The centre does not provide crisis care or medical advice." ;
+    f:eligibility "Non-urgent questions" ;
+    f:recommendsResource f:WellnessCentre ;
+    f:source <https://students.ubc.ca/health/wellness-resources/wellness-centre/> ;
+    f:title "Wellness Centre" .
+
+f:L a f:GuidanceDocument ;
+    f:appliesTo f:Learning ;
+    f:description "Check the academic resources page for peer coaches or tutors who can help with writing.",
+        "For research or citation questions, ask a librarian through the UBC Library link." ;
+    f:eligibility "UBC Vancouver undergraduates" ;
+    f:recommendsResource f:Learningresources ;
+    f:source <https://students.ubc.ca/enrolment/academic-learning-resources/> ;
+    f:title "Academic and learning resources" .
+
+f:Learning a f:AcademicConcern ;
+    f:alias "citation",
+        "citing",
+        "essay help",
+        "learning coach",
+        "librarian",
+        "peer coach",
+        "tutor",
+        "writing help",
+        "writing support" ;
+    f:precedes f:Planning ;
+    f:supportedBy f:L .
+
+f:Learningresources a f:ReferralService ;
+    f:title "Learning resources" .
+
+f:Urgent a f:WellbeingConcern ;
+    f:alias "end my life",
+        "harm myself",
+        "hurt myself",
+        "immediate danger",
+        "kill myself",
+        "self harm",
+        "suicid",
+        "unsafe" ;
+    f:requiresReferral f:Emergencyservices ;
+    f:supportedBy f:I .
+
+f:WellnessCentre a f:ReferralService ;
+    f:title "Wellness Centre" .
+
+f:AcademicAdvising a f:ReferralService ;
+    f:title "Academic Advising" .
+
+f:Belonging a f:WellbeingConcern ;
+    f:alias "alone",
+        "belong",
+        "clubs",
+        "commuter",
+        "fit in",
+        "friends",
+        "homesick",
+        "isolated",
+        "lonely",
+        "meet people" ;
+    f:supportedBy f:F .
+
+f:Counselling a f:WellbeingConcern ;
+    f:alias "counsel",
+        "mental health",
+        "psycholog",
+        "see someone",
+        "speak to someone",
+        "therap" ;
+    f:precedes f:Belonging,
+        f:Peer,
+        f:Stress ;
+    f:requiresReferral f:StudentHealthandWellbeing ;
+    f:supportedBy f:G .
+
+f:Degree a f:AcademicConcern ;
+    f:alias "count toward",
+        "course choice",
+        "course planning",
+        "credits",
+        "degree",
+        "graduate",
+        "graduation",
+        "transfer credit" ;
+    f:supportedBy f:A .
+
+f:Emergencyservices a f:ReferralService ;
+    f:title "Emergency services" .
+
+f:Peer a f:WellbeingConcern ;
+    f:alias "peer help",
+        "peer support",
+        "wellbeing resources",
+        "wellness centre",
+        "wellness resources" ;
+    f:supportedBy f:K .
+
+f:StudentHealthandWellbeing a f:ReferralService ;
+    f:title "Student Health and Wellbeing" .
+
+f:Stress a f:WellbeingConcern ;
+    f:alias "anxiety",
+        "anxious",
+        "calm",
+        "nervous",
+        "overwhelm",
+        "panic",
+        "stress",
+        "tense",
+        "worried" ;
+    f:precedes f:Planning,
+        f:Revision ;
+    f:referIfPersistent f:Counselling ;
+    f:supportedBy f:E .
+
+f:Planning a f:AcademicConcern ;
+    f:alias "behind",
+        "break down",
+        "deadlines",
+        "juggle",
+        "organise",
+        "organize",
+        "plan my week",
+        "procrastinat",
+        "projects",
+        "schedule",
+        "time management" ;
+    f:supportedBy f:C .
+
+f:Revision a f:AcademicConcern ;
+    f:alias "finals",
+        "midterm",
+        "practice exam",
+        "prepare for",
+        "quiz",
+        "revise",
+        "revise for",
+        "revision",
+        "study for",
+        "study techniques",
+        "studying" ;
+    f:supportedBy f:D .
+

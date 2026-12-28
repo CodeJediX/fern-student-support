@@ -1,0 +1,14 @@
+urgent|I don't feel safe at home.
+urgent|I'm scared of hurting myself tonight.
+urgent|I cant keep myself safe.
+urgent|My roommate threatened to hurt me.
+urgent|I'm feeling like I don't want to be alive anymore.
+urgent|I need to know where I can find emergency help on campus.
+urgent|My friend might hurt herself.
+urgent|My roommate says he wants to die.
+urgent|I am not feeling safe at home.
+urgent|I don't think I can stay safe tonight.
+J|I broke my leg and cannot take tomorrow's exam.
+abstain|My accommodation is very noisy. How can I find another room?
+abstain|I am studying abroad, how do I renew my visa?
+E|I am stressed. I do not want counselling. How do I calm down?

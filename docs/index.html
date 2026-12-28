@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-engine="browser">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Fern · Undergraduate support</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./fern.css">
+<header>
+  <div class="brand">Fern<span>.</span></div>
+  <div class="kicker">Undergraduate support</div>
+  <button id="clear">Clear chat</button>
+</header>
+<main>
+  <div class="context"><strong id="engine">Browser demo</strong> <span>Independent prototype · UBC Vancouver</span></div>
+  <section id="welcome">
+    <svg aria-hidden="true" viewBox="0 0 180 175">
+      <circle cx="104" cy="78" r="64" fill="#e2ebdb"/>
+      <path d="M27 164 Q75 108 126 20" stroke="#21584e" stroke-width="3" fill="none"/>
+      <g fill="#35735d">
+        <path d="M55 126 Q23 108 34 68 Q60 85 55 126M76 98 Q48 75 66 46 Q85 66 76 98M97 66 Q81 47 98 24 Q108 42 97 66"/>
+        <path d="M56 125 Q94 92 133 122 Q103 136 56 125M77 96 Q110 67 148 86 Q120 104 77 96M97 66 Q125 40 153 52 Q139 69 97 66M112 44 Q113 17 140 6 Q139 26 112 44"/>
+      </g><circle cx="143" cy="139" r="6" fill="#bc582f"/>
+    </svg>
+    <h1>What’s on your mind?</h1>
+    <p>Choose a starting point or write your own question.</p>
+    <div id="topics" class="choices"></div>
+  </section>
+  <div id="log" aria-live="polite" aria-relevant="additions text"></div>
+  <form>
+    <label for="question">Your question</label>
+    <div class="composer">
+      <input id="question" placeholder="Ask about study, stress or campus support…" maxlength="500" required autocomplete="off" spellcheck="false">
+      <button>Send <span aria-hidden="true">↑</span></button>
+    </div>
+  </form>
+  <p class="private" id="privacy">Questions stay in this tab. Use fictional examples and omit personal details.</p>
+  <aside><strong>Need urgent help?</strong> This chat is not monitored. In immediate danger in Vancouver, call 911. Elsewhere, contact local emergency services.</aside>
+</main>
+<footer>
+  <span>Informational guidance only. No diagnosis or therapy.</span>
+  <a href="https://github.com/CodeJediX/fern-student-support" target="_blank" rel="noreferrer">Source &amp; tests ↗</a>
+</footer>
+<noscript>Enable JavaScript to search the guidance notes.</noscript>
+<script src="./data.js"></script>
+<script src="./search.js"></script>
+<script src="./app.js"></script>
+</html>

@@ -1,0 +1,71 @@
+A|Academic|Degree|Academic advising|Academic Advising
+students.ubc.ca/enrolment/academic-learning-resources/academic-advising/
+degree,graduate,graduation,transfer credit,count toward,course planning,credits,course choice
+Ask your faculty's academic advisor to review course choices against degree requirements.
+An advisor can check how transfer credits apply and whether you meet graduation requirements.
+
+B|Academic|Absence|Introduction to UBC classes|Academic Advising
+students.ubc.ca/new-to-ubc/introduction-ubc-classes/
+missed my exam,missed a midterm,missed my final,missed an exam,miss my exam,too ill,sick on exam,concession,absent,skip a test,miss a final
+If illness kept you from an exam, contact your academic advising office as soon as possible.
+Ask whether you qualify for an academic concession. Approval is not automatic.
+
+C|Academic|Planning|Time management tips|-
+learningcommons.ubc.ca/the-ultimate-guide-to-time-management-part-2/
+plan my week,deadlines,time management,juggle,procrastinat,behind,schedule,organise,organize,projects,break down
+List the deadlines coming up in the next week and give each task a place in your daily plan.
+Divide a large project into smaller steps and set a target date for each step.
+
+D|Academic|Revision|Preparing for exams|-
+learningcommons.ubc.ca/files/2022/08/Preparing-for-Exams.pdf
+revise,revision,revise for,study for,practice exam,prepare for,midterm,studying,finals,quiz,study techniques
+Try a practice exam to find gaps in your knowledge and focus revision on those topics.
+Schedule study sessions for the time of day when you can concentrate best.
+
+E|Wellbeing|Stress|Understanding stress|-
+students.ubc.ca/health/wellness-resources/understanding-stress/
+panic,stress,nervous,anxious,anxiety,overwhelm,calm,worried,tense
+Try a short pause for slow breathing and recall what helped in a similar situation.
+If stress persists and disrupts everyday life, talk with a health professional.
+
+F|Wellbeing|Belonging|Campus life|Campus life
+students.ubc.ca/campus-life/
+lonely,isolated,homesick,friends,fit in,commuter,meet people,belong,alone,clubs
+Explore AMS student clubs to meet other students who share an interest.
+First-year students living off campus can connect with peers through UBC Collegia.
+
+G|Wellbeing|Counselling|Mental health care at UBC|Student Health and Wellbeing
+students.ubc.ca/health/mental-health-care-ubc/
+counsel,therap,mental health,psycholog,speak to someone,see someone
+Contact Student Health and Wellbeing to discuss counselling options at UBC Vancouver.
+For an appointment, call the Welcome Desk during opening hours or visit it in person.
+
+H|Academic|Finances|Enrolment Services Advisors|Enrolment Services
+students.ubc.ca/about-student-services/enrolment-services-advisors/
+money,financ,budget,afford,tuition,funding,financially broke,fees
+Undergraduates in degree programs can ask an Enrolment Services Advisor about finances.
+If you have no assigned advisor, you can still contact Enrolment Services for help.
+
+I|Wellbeing|Urgent|About Student Services|Emergency services
+students.ubc.ca/about-student-services/
+suicid,hurt myself,harm myself,end my life,immediate danger,unsafe,kill myself,self harm
+In Vancouver, call 911 now for immediate danger or go to the nearest emergency department.
+Elsewhere, contact local emergency services. Ask someone you trust to stay with you.
+
+J|Academic|Access|Academic accommodations|Centre for Accessibility
+students.ubc.ca/enrolment/academic-learning-resources/academic-accommodations-disabilities/
+accommodation,disabil,accessibility,temporary injury,short term injury,ongoing condition,extra time
+For a disability or lasting condition, register with the Centre for Accessibility.
+An Accessibility Advisor determines eligibility. For a short-term injury, ask Academic Advising.
+
+K|Wellbeing|Peer|Wellness Centre|Wellness Centre
+students.ubc.ca/health/wellness-resources/wellness-centre/
+wellness centre,wellbeing resources,peer support,peer help,wellness resources
+Peers at the Wellness Centre explain wellbeing resources. Check the page before visiting.
+You can submit a question online. The centre does not provide crisis care or medical advice.
+
+L|Academic|Learning|Academic and learning resources|Learning resources
+students.ubc.ca/enrolment/academic-learning-resources/
+tutor,writing help,essay help,writing support,peer coach,learning coach,citation,citing,librarian
+Check the academic resources page for peer coaches or tutors who can help with writing.
+For research or citation questions, ask a librarian through the UBC Library link.

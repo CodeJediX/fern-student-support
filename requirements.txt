@@ -1,0 +1,5 @@
+Flask==2.3.2
+Werkzeug>=2.3.3,<4
+numpy==2.2.6
+rdflib==7.6.0
+requests==2.34.2

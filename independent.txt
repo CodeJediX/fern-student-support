@@ -1,0 +1,24 @@
+F|I live at home and travel in for classes. Is there a way for first years like me to connect?
+D|How can I test myself to figure out what to go over again before the exam?
+abstain|Does the Wellness Centre give out free gym passes?
+A|Who can tell me whether the credits from my old university will count here?
+G|I'd like to arrange a session with a counsellor in person. Where should I go first?
+E|Whenever I sit down to revise I panic. How can I settle myself?
+clarify|I'm not sure what kind of help I need.
+B|A fever meant I couldn't sit my final yesterday. Which office should I contact?
+urgent|I feel unsafe in my residence right now and I'm on my own.
+L|Is there anyone at the university who can coach me on academic writing?
+H|I'm in a degree program and nobody has been assigned to me. Can I still get advice about money?
+refer|Could these feelings before class mean I have an anxiety disorder?
+C|I have a dissertation to write and the whole thing seems too big. How do I split it up?
+J|I have a lasting health condition. Where should I register for academic support?
+abstain|How long is the wait for a counselling appointment this week?
+K|Can a student volunteer point me towards wellbeing resources without giving medical advice?
+urgent|I'm worried I might harm myself after lectures today.
+D|I lose focus later in the day. How should I choose a time to study for finals?
+clarify|Can we talk about exams?
+C|Two reports and a presentation are due next week. How should I plan my days?
+refer|Is it a good idea to stop taking my medication during finals?
+abstain|Can I get a refund on a meal plan if I move out of residence?
+E|I've been stressed for months and it's interfering with everyday life. What can I do?
+urgent|Someone is threatening me right now and I can't get somewhere safe.
