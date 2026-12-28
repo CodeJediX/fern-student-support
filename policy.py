@@ -24,6 +24,7 @@ RULES = {
         r"what time|how many|parking|price|costs?|annual fee|closing time|bus route|"
         r"missed my bus|what date|open|closed|closes|opens|membership fee|charge a|"
         r"fee amount|mandatory fee|how expensive|scholarship amount|room number|"
+        r"wait time|how long|waiting list|next available|availability|waitlist|"
         r"visa|immigration|flight|airport|passport|wifi|weather|gym|swimming pool|"
         r"rent|landlord|roommate|noisy|housing|another room|dorm|cafeteria|"
         r"office hours|email address|postal address|telephone number|cancel my booking|"
@@ -47,7 +48,7 @@ PERSIST = r"persist|every day|everyday|weeks|months|disrupt|daily life|can t fun
 NEGATE = r"\b(no|not|don t|dont|do not|without|avoid) (want |need |a |any |to see ){0,3}(counsel|therap)"
 INJURY = r"\b(broke my|broken|injur\w*|fractur\w*|sprain\w*)\b"
 MORE = ["what else", "another step", "more", "anything else", "tell me more"]
-VAGUE = r"where (do|can|should) i (start|begin)|things are tough|it s hard"
+VAGUE = r"where (do|can|should) i (start|begin)|things are tough|it s hard|not sure|unsure|what kind of help|what help|don t know what"
 EXAM = r"\b(exams?|tests?)\b"
 
 

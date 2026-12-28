@@ -12,13 +12,13 @@ Ask whether you qualify for an academic concession. Approval is not automatic.
 
 C|Academic|Planning|Time management tips|-
 learningcommons.ubc.ca/the-ultimate-guide-to-time-management-part-2/
-plan my week,deadlines,time management,juggle,procrastinat,behind,schedule,organise,organize,projects,break down
+plan my week,deadlines,time management,juggle,procrastinat,behind,schedule,organise,organize,projects,break down,split it up,split up,smaller tasks,plan my day,divide a project
 List the deadlines coming up in the next week and give each task a place in your daily plan.
 Divide a large project into smaller steps and set a target date for each step.
 
 D|Academic|Revision|Preparing for exams|-
 learningcommons.ubc.ca/files/2022/08/Preparing-for-Exams.pdf
-revise,revision,revise for,study for,practice exam,prepare for,midterm,studying,finals,quiz,study techniques
+revise,revision,revise for,study for,practice exam,prepare for,midterm,studying,finals,quiz,study techniques,test myself,self testing,practice test
 Try a practice exam to find gaps in your knowledge and focus revision on those topics.
 Schedule study sessions for the time of day when you can concentrate best.
 

@@ -192,7 +192,7 @@ def ask(q, previous=""):
     if N.Access in active and match(rules.INJURY):
         best = "J2"
     if best[0] == "H" and match(
-        r"no assigned|without an advisor|don t have|not assigned"
+        r"no assigned|without an advisor|don t have|not assigned|nobody has been assigned"
     ):
         best = "H2"
     if more:
@@ -267,6 +267,8 @@ def ask(q, previous=""):
             r"to (miss|skip)|allow me to|to avoid",
             tail.lower(),
         ) or (k not in stem and re.search(r"\byou", tail.lower())):
+            safe = False
+        if best == "F2" or "immediate" in tail.lower():
             safe = False
         if k == "B" and not re.search(
             "ill|sick|miss|exam|midterm|test|paper", tail.lower()

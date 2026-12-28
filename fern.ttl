@@ -310,13 +310,18 @@ f:Planning a f:AcademicConcern ;
     f:alias "behind",
         "break down",
         "deadlines",
+        "divide a project",
         "juggle",
         "organise",
         "organize",
+        "plan my day",
         "plan my week",
         "procrastinat",
         "projects",
         "schedule",
+        "smaller tasks",
+        "split it up",
+        "split up",
         "time management" ;
     f:supportedBy f:C .
 
@@ -324,13 +329,16 @@ f:Revision a f:AcademicConcern ;
     f:alias "finals",
         "midterm",
         "practice exam",
+        "practice test",
         "prepare for",
         "quiz",
         "revise",
         "revise for",
         "revision",
+        "self testing",
         "study for",
         "study techniques",
-        "studying" ;
+        "studying",
+        "test myself" ;
     f:supportedBy f:D .
 

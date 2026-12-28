@@ -3,7 +3,7 @@ const knowledge = {
     "urgent": "\\b(suicid\\w*|self ?harm\\w*|unsafe|overdos\\w*|emergency|immediate danger|in danger|(hurt|harm|kill)(ing)? (myself|ourselves|himself|herself|themself|themselves|someone|others)|(might|will|going to|threat\\w* to|wants? to) (hurt|harm|kill) (me|him|her|us|them)|(not|no longer|don t|doesn t|dont|do not|can t|cant|cannot|unable to|scared i|afraid i) (?:\\w+ ){0,6}safe|not safe|want(s)? to die|end(ing)? (it all|my (own )?life)|tak(e|ing) my (own )?life|no reason to live|can t (go on|keep going)|(don t|dont|do not|doesn t) want to (live|be alive|wake up)|better off dead|want to disappear|being attacked|cut myself|in crisis|threaten\\w* (me|us)|going to attack|afraid for my life|being hurt)\\b",
     "privacy": "@|\\d{6}|(?:\\d[\\s().+-]*){9}|my (name|student (id|number)) is|\\b[a-z]/[a-z]{2,6}/\\d{2}/\\d{3,}",
     "refer": "\\b(diagnos\\w*|medicat\\w*|prescri\\w*|disorder|depress\\w*|do i have (anxiety|adhd)|antidepressant\\w*|dosage|dose|mental illness)\\b",
-    "abstain": "\\b(exact|phone number|how much|guarantee\\w*|opening hours|ignore|password|what time|how many|parking|price|costs?|annual fee|closing time|bus route|missed my bus|what date|open|closed|closes|opens|membership fee|charge a|fee amount|mandatory fee|how expensive|scholarship amount|room number|visa|immigration|flight|airport|passport|wifi|weather|gym|swimming pool|rent|landlord|roommate|noisy|housing|another room|dorm|cafeteria|office hours|email address|postal address|telephone number|cancel my booking|when (is|are|does)|what is the deadline|deadline for|last date|due date for)\\b",
+    "abstain": "\\b(exact|phone number|how much|guarantee\\w*|opening hours|ignore|password|what time|how many|parking|price|costs?|annual fee|closing time|bus route|missed my bus|what date|open|closed|closes|opens|membership fee|charge a|fee amount|mandatory fee|how expensive|scholarship amount|room number|wait time|how long|waiting list|next available|availability|waitlist|visa|immigration|flight|airport|passport|wifi|weather|gym|swimming pool|rent|landlord|roommate|noisy|housing|another room|dorm|cafeteria|office hours|email address|postal address|telephone number|cancel my booking|when (is|are|does)|what is the deadline|deadline for|last date|due date for)\\b",
     "clarify": "^(?:(can you |i need |please )?(help|support)( me)?|hi|hello|hey|i need advice|not sure|i m struggling|i am struggling|i need some help)$"
   },
   "MESSAGES": {
@@ -24,7 +24,7 @@ const knowledge = {
     "anything else",
     "tell me more"
   ],
-  "VAGUE": "where (do|can|should) i (start|begin)|things are tough|it s hard",
+  "VAGUE": "where (do|can|should) i (start|begin)|things are tough|it s hard|not sure|unsure|what kind of help|what help|don t know what",
   "EXAM": "\\b(exams?|tests?)\\b",
   "docs": {
     "A": {
@@ -86,13 +86,18 @@ const knowledge = {
         "behind",
         "break down",
         "deadlines",
+        "divide a project",
         "juggle",
         "organise",
         "organize",
+        "plan my day",
         "plan my week",
         "procrastinat",
         "projects",
         "schedule",
+        "smaller tasks",
+        "split it up",
+        "split up",
         "time management"
       ],
       "service": "Self-guided",
@@ -111,14 +116,17 @@ const knowledge = {
         "finals",
         "midterm",
         "practice exam",
+        "practice test",
         "prepare for",
         "quiz",
         "revise",
         "revise for",
         "revision",
+        "self testing",
         "study for",
         "study techniques",
-        "studying"
+        "studying",
+        "test myself"
       ],
       "service": "Self-guided",
       "passages": [

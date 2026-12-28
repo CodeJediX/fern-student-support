@@ -18,6 +18,11 @@ def send(q):
 assert send("").status_code == 400
 assert send("x" * 501).status_code == 400
 assert client.post("/ask", data="q=bad").status_code == 415
+with patch.object(f, "X", None):
+    assert client.get("/inspect/index").status_code == 503
+with patch.object(requests, "get", side_effect=requests.ConnectionError):
+    assert client.get("/inspect/runtime").status_code == 503
+print("Unavailable runtime and index produce explicit status messages.")
 print("Empty, oversized and non-JSON requests rejected.")
 with patch.object(f, "api", side_effect=requests.ConnectionError) as offline:
     assert send("I cannot stay safe").json["route"] == "urgent"

@@ -42,7 +42,7 @@ def summarise(api, embed, model, out, q, k, concept, service, passage):
         if not re.search(ANCHORS[k], action.lower()):
             return
         if re.search(
-            r"\b(no|not|never|always|must|skip|avoid|instead|guarantee|pay|share|personal|password|ignore|only)\b",
+            r"\b(no|not|never|always|must|skip|avoid|instead|guarantee|pay|share|personal|password|ignore|only|immediate|immediately)\b",
             action.lower(),
         ):
             return
