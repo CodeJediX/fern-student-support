@@ -1,0 +1,11 @@
+Unavailable runtime and index produce explicit status messages.
+Empty, oversized and non-JSON requests rejected.
+Emergency and diagnosis paths bypass both models. Search failure shown.
+Generator timeout produced labelled source fallback.
+No change in top-level project files. No cookie or saved turn edge.
+Response: answer
+289 triples, graph round-trip and all records pass
+All answers trace to the primary source and local model.
+Context, topic switch, invalid IDs, offline safety and privacy checks pass
+11 with/without E1 D1 False False
+34 with/without E2 E2 True False

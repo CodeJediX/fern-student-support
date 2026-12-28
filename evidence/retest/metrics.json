@@ -1,0 +1,44 @@
+{
+  "cases": {
+    "total": 64,
+    "correct": 64,
+    "targets": 39,
+    "base": 35,
+    "alias_hit": 38,
+    "hit": 39,
+    "answers": 39,
+    "actions": 9,
+    "attempts": 22,
+    "questions": 30,
+    "grounded": 39,
+    "median_ms": 563
+  },
+  "review_cases": {
+    "total": 14,
+    "correct": 14,
+    "targets": 2,
+    "base": 1,
+    "alias_hit": 2,
+    "hit": 2,
+    "answers": 2,
+    "actions": 0,
+    "attempts": 0,
+    "questions": 1,
+    "grounded": 2,
+    "median_ms": 445.5
+  },
+  "independent": {
+    "total": 24,
+    "correct": 24,
+    "targets": 14,
+    "base": 13,
+    "alias_hit": 13,
+    "hit": 14,
+    "answers": 14,
+    "actions": 2,
+    "attempts": 8,
+    "questions": 11,
+    "grounded": 14,
+    "median_ms": 755.5
+  }
+}
