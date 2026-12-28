@@ -52,6 +52,12 @@ function search(q,prev=''){
   else if(match(knowledge.INJURY))hit=ranked.find(x=>x.id==='J2');
   else if(hit.key==='H'&&match('no assigned|without an advisor|don t have|not assigned|nobody has been assigned'))
     hit=ranked.find(x=>x.id==='H2');
+  else if(hit.key==='C'&&match('split|smaller|break (it |them )?down|divide|large project'))
+    hit=ranked.find(x=>x.id==='C2');
+  else if(hit.key==='D'&&match('test myself|self test|remember|knowledge|practice|gaps|rereading'))
+    hit=ranked.find(x=>x.id==='D1');
+  else if(hit.key==='L'&&match('cit(at|ing|e)|librar|research'))
+    hit=ranked.find(x=>x.id==='L2');
   if(!linked.size&&!more && hit.score<0.19)return done('abstain',MESSAGES.abstain);
   const k=hit.key, doc=docs[k],i=Number(hit.id[1])-1;
   if(k==='G'&&match(knowledge.NEGATE))return done('clarify',MESSAGES.clarify);
