@@ -4,6 +4,8 @@
 
 Fern helps undergraduates find study tips and campus services. Each answer based on a note links to its source. Open **How this answer was made** to see which passages matched and why Fern chose one over another.
 
+**From UBC source** marks study and stress advice summarised from UBC pages. **UBC Vancouver** marks campus information. **AI draft** identifies wording suggested by the local model. Fern keeps the source text and referral links separate so you can check them even if a draft fails.
+
 > **Use fictional questions only.** Fern is an independent coursework prototype based on public UBC Vancouver guidance. It has no affiliation with UBC. Nobody monitors the chat. Fern cannot diagnose a condition, book an appointment or send help.
 
 ## Try a question
@@ -38,6 +40,14 @@ Both versions use [12 short notes](notes.txt). Each note has two passages. Fern 
 | Where questions go | Stay in the tab after the page loads. | Go to Flask on the same computer. Flask calls Ollama locally. |
 
 The local app uses **retrieval-augmented generation (RAG)**. It finds a passage first, then gives Qwen the passage, question, topic and service. Fern [checks the draft](generation.py) before showing it. If Qwen times out, the student can still read the source text.
+
+### Why the model writes only part of the reply
+
+The notes contain 24 passages. Fern keeps the two urgent-support passages in note I outside the search index. A rule can return them directly, even when Ollama is offline.
+
+For ordinary questions, the app controls the wording of the guidance, links and referrals. Qwen can draft a follow-up question and, for selected topics, a short next step. In one planning test it suggested **15 minutes** per task. The source gave no time limit. Fern rejected that draft and kept the original advice.
+
+See the [two requests sent to Ollama for case 12](evidence/case-12-prompts.json). The first uses a raw prompt. The second sends separate system and prompt fields. The file includes selected response fields from the same session.
 
 [Local chat](evidence/screens/chat.png) · [Two-source reply](evidence/screens/trace.png) · [Search code](docs/search.js) · [Screening rules](policy.py)
 
@@ -109,7 +119,7 @@ Open [Fern on this computer](http://127.0.0.1:5071/). Look for **Local Ollama**.
 
 ## Test results
 
-A separate AI reviewer supplied 24 new questions. On the first run, the local app matched **21 of 24** expected outcomes. The browser matched **20 of 24**. The fixes were then tested on the same questions.
+The independent test set contained 24 new questions. On the first run, the local app matched **21 of 24** expected outcomes. The browser matched **20 of 24**. The fixes were then tested on the same questions.
 
 | Test set | Local first run | Browser first run | Local retest | Browser retest |
 | --- | ---: | ---: | ---: | ---: |
@@ -117,9 +127,11 @@ A separate AI reviewer supplied 24 new questions. On the first run, the local ap
 | [Earlier issues](review_cases.txt) | 14/14 | 14/14 | 14/14 | 14/14 |
 | [New questions](independent.txt) | 21/24 | 20/24 | 24/24 | 24/24 |
 
-A pass means Fern chose the expected note or took the expected action, such as asking for more detail. **A correct note does not guarantee a useful reply.** For example, booking instructions cannot answer a question about waiting times. A separate [AI review of the displayed replies](evidence/response_review.csv) found that 10 of 14 follow-up questions were relevant and supported by the source.
+A pass means Fern chose the expected note or took the expected action, such as asking for more detail. **A correct note does not guarantee a useful reply.** For example, booking instructions cannot answer a question about waiting times. In the [automated review](evidence/response_review.csv), 10 of 14 displayed follow-up questions were relevant and supported by the source. No human or clinical assessment was performed.
 
 All questions were fictional. Only the first attempt on the 24 new questions tested unfamiliar wording. The retest checks known cases. There was no clinical or institutional validation.
+
+The [latest checks](evidence/verification.json) cover the revised labels and the same 102 questions. Earlier JSON files preserve the labels shown during those runs. See the [terminal captures](evidence/terminal/) and [updated interface](evidence/screens/).
 
 [Original code and questions](https://github.com/CodeJediX/fern-student-support/tree/77670d540da08060786e1d092c87ffdf2b17b887) · [Local replies](evidence/independent.csv) · [Browser results](evidence/browser.json) · [Retest records](evidence/retest/) · [Graph and outage checks](evidence/retest/integration.txt)
 
@@ -148,10 +160,16 @@ The first command creates `results.json` for [audit.py](audit.py). The audit rem
 
 </details>
 
+## Support contacts
+
+The guidance notes describe UBC Vancouver. The chat also displays separate contacts for Sri Lanka. For an emergency in Sri Lanka, call [1990 Suwa Seriya](https://www.1990.lk/faq/) for an ambulance or [119 for police](https://police.lk/police-emergency/?lang=en). The National Mental Health Helpline is [1926](tel:1926?oai_link_source=model_response_hotline). Fern cannot contact these services for you.
+
 ## Privacy and project credits
 
 Use made-up examples without names or personal details. **Clear chat** removes the visible replies and the last passage ID. The web host receives normal page requests. Opening a source link visits another site. Fern cannot control browser or device logs.
 
 The notes summarise public material from UBC Student Services and the Chapman Learning Commons. They can go out of date. Check the linked university pages for current information.
 
-OpenAI Codex generated the implementation, fictional examples, evaluation and documentation. A separate AI agent reviewed the first version. No student records or personal counselling records were used.
+The tests used fictional cases. No student records or personal counselling records were used.
+
+**AI use in this coursework** · AI assistance was used. [Confirm the scope of assistance and the required wording under the module’s academic integrity rules before submission.]

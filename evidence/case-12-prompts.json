@@ -1,0 +1,52 @@
+{
+  "case": 12,
+  "question": "I keep putting off a large project. How do I get started?",
+  "calls": [
+    {
+      "endpoint": "http://127.0.0.1:11434/api/generate",
+      "request": {
+        "model": "fern-qwen",
+        "prompt": "<|im_start|>system\nWrite one short practical question. Do not include private details.<|im_end|>\n<|im_start|>user\nTopic: Planning. Service: Self-guided.\nGuidance: Divide a large project into smaller steps and set a target date for each step.\nStudent: I keep putting off a large project. How do I get started?\n<|im_end|>\n<|im_start|>assistant\nWhich task would you",
+        "raw": true,
+        "stream": false,
+        "options": {
+          "temperature": 0,
+          "seed": 7,
+          "num_ctx": 1024,
+          "num_predict": 32,
+          "stop": [
+            "?",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "response": {
+        "model": "fern-qwen",
+        "response": " start first, and why",
+        "done_reason": "stop",
+        "eval_count": 6
+      }
+    },
+    {
+      "endpoint": "http://127.0.0.1:11434/api/generate",
+      "request": {
+        "model": "fern-qwen",
+        "prompt": "Topic: Planning. Resource: Self-guided.\nEvidence: Divide a large project into smaller steps and set a target date for each step.\nStudent: I keep putting off a large project. How do I get started?\nSuggest one immediate action for this student in 15 words or less. Use the evidence. Begin with a verb. No greeting or questions.",
+        "stream": false,
+        "system": "Help a university student. Use only the evidence. Do not add promises, contacts or details.",
+        "options": {
+          "seed": 7,
+          "temperature": 0,
+          "num_predict": 50,
+          "num_ctx": 1024
+        }
+      },
+      "response": {
+        "model": "fern-qwen",
+        "response": "Start by setting a target date for each step.",
+        "done_reason": "stop",
+        "eval_count": 11
+      }
+    }
+  ]
+}

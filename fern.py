@@ -224,7 +224,7 @@ def ask(q, previous=""):
         ref = next(iter(resources([extra])))
         out["referral"] = dict(doc=ref, action=chunks[ref + "1"], **docs[ref])
     ctx = [chunks[best], chunks[other]]
-    out.update(passages=ctx, kind="General guidance" if k in "CDE" else "UBC Vancouver")
+    out.update(passages=ctx, kind="From UBC source" if k in "CDE" else "UBC Vancouver")
     stem = dict(
         C="Which task would you",
         D="Which topic would you",

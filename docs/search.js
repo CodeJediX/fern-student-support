@@ -65,7 +65,7 @@ function search(q,prev=''){
   const pair='BEGHJK'.includes(k)||(k==='F'&&match('commut|off campus'));
   const answer=pair?passages.join(' '):passages[0];
   const response={...done('answer',answer,k),passages,hit:hit.id,linked:[...linked],
-    more,another:!more&&!pair,kind:'CDE'.includes(k)?'General guidance':'UBC Vancouver',
+    more,another:!more&&!pair,kind:'CDE'.includes(k)?'From UBC source':'UBC Vancouver',
     cos:hit.score.toFixed(3),base:ranked[0].id,raw:ranked[0].score.toFixed(3)};
   if(doc.referrals.length && match(knowledge.PERSIST)&&!match(knowledge.NEGATE)){
     const ref=doc.referrals[0];

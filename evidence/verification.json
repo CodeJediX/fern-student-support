@@ -1,0 +1,55 @@
+{
+  "purpose": "Regression test after updating source labels and support contacts. Same cases as the published retest.",
+  "local": {
+    "cases": {
+      "total": 64,
+      "correct": 64
+    },
+    "review_cases": {
+      "total": 14,
+      "correct": 14
+    },
+    "independent": {
+      "total": 24,
+      "correct": 24
+    }
+  },
+  "browser": {
+    "cases": {
+      "total": 64,
+      "correct": 64
+    },
+    "review_cases": {
+      "total": 14,
+      "correct": 14
+    },
+    "independent": {
+      "total": 24,
+      "correct": 24
+    }
+  },
+  "integration": [
+    "Unavailable runtime and index produce explicit status messages.",
+    "Empty, oversized and non-JSON requests rejected.",
+    "Emergency and diagnosis paths bypass both models. Search failure shown.",
+    "Generator timeout produced labelled source fallback.",
+    "No change in top-level project files. No cookie or saved turn edge.",
+    "Response: answer",
+    "289 triples, graph round-trip and all records pass",
+    "All answers trace to the primary source and local model.",
+    "Context, topic switch, invalid IDs, offline safety and privacy checks pass",
+    "11 with/without E1 D1 False False",
+    "34 with/without E2 E2 True False"
+  ],
+  "interface": {
+    "test": "Case 12 submitted on local and browser versions at 375 CSS pixels",
+    "label": "From UBC source",
+    "contacts_visible": [
+      "1990",
+      "119",
+      "1926"
+    ],
+    "horizontal_overflow": false,
+    "clear_chat": "passed"
+  }
+}
