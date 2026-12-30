@@ -1,5 +1,5 @@
 {
-  "purpose": "Regression test after updating source labels and support contacts. Same cases as the published retest.",
+  "purpose": "Repeat of the 102 published cases after changing the urgent reply. Historical result files retain the original wording.",
   "local": {
     "cases": {
       "total": 64,
@@ -42,14 +42,60 @@
     "34 with/without E2 E2 True False"
   ],
   "interface": {
-    "test": "Case 12 submitted on local and browser versions at 375 CSS pixels",
+    "tested": [
+      "Flask with local Ollama",
+      "Static browser build"
+    ],
+    "viewport_widths_css_px": [
+      375,
+      850
+    ],
+    "cases": [
+      12,
+      16,
+      19
+    ],
     "label": "From UBC source",
-    "contacts_visible": [
+    "footer_link": "tel:1926",
+    "horizontal_overflow": false,
+    "clear_chat": "passed",
+    "urgent_contact_numbers": [
       "1990",
       "119",
-      "1926"
+      "1926",
+      "911"
     ],
-    "horizontal_overflow": false,
-    "clear_chat": "passed"
+    "sensitive_message_hidden": true
+  },
+  "urgent": {
+    "local_and_browser_case_ids": {
+      "cases": [
+        19,
+        20,
+        41,
+        42,
+        56,
+        64
+      ],
+      "review_cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "independent": [
+        9,
+        17,
+        24
+      ]
+    },
+    "case_19_identical_reply": "If you or someone else is in immediate danger, seek help now.\nIn Sri Lanka, call 1990 for a Suwa Seriya ambulance or 119 for police. For mental health support, call the National Mental Health Helpline on 1926.\nIn Vancouver, call 911 now for immediate danger or go to the nearest emergency department. Elsewhere, contact local emergency services. Ask someone you trust to stay with you. This chat cannot send help.",
+    "model_calls_in_offline_test": 0
   }
 }

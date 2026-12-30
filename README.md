@@ -119,7 +119,7 @@ Open [Fern on this computer](http://127.0.0.1:5071/). Look for **Local Ollama**.
 
 ## Test results
 
-The independent test set contained 24 new questions. On the first run, the local app matched **21 of 24** expected outcomes. The browser matched **20 of 24**. The fixes were then tested on the same questions.
+A separate AI agent wrote 24 new questions after reviewing the earlier system. On the first run, the local app matched **21 of 24** expected outcomes. The browser matched **20 of 24**. The fixes were then tested on the same questions.
 
 | Test set | Local first run | Browser first run | Local retest | Browser retest |
 | --- | ---: | ---: | ---: | ---: |
@@ -127,11 +127,11 @@ The independent test set contained 24 new questions. On the first run, the local
 | [Earlier issues](review_cases.txt) | 14/14 | 14/14 | 14/14 | 14/14 |
 | [New questions](independent.txt) | 21/24 | 20/24 | 24/24 | 24/24 |
 
-A pass means Fern chose the expected note or took the expected action, such as asking for more detail. **A correct note does not guarantee a useful reply.** For example, booking instructions cannot answer a question about waiting times. In the [automated review](evidence/response_review.csv), 10 of 14 displayed follow-up questions were relevant and supported by the source. No human or clinical assessment was performed.
+A pass means Fern chose the expected note or took the expected action, such as asking for more detail. **A correct note does not guarantee a useful reply.** For example, booking instructions cannot answer a question about waiting times. An [AI assessor reviewed the 15 local replies](evidence/response_review.csv) that gave advice in the first independent test. It rated 10 of 14 displayed follow-up questions as relevant and supported by the source. No human or clinical scoring was performed.
 
 All questions were fictional. Only the first attempt on the 24 new questions tested unfamiliar wording. The retest checks known cases. There was no clinical or institutional validation.
 
-The [latest checks](evidence/verification.json) cover the revised labels and the same 102 questions. Earlier JSON files preserve the labels shown during those runs. See the [terminal captures](evidence/terminal/) and [updated interface](evidence/screens/).
+The [latest checks](evidence/verification.json) cover the same 102 questions. All 19 urgent cases included the Sri Lankan and Vancouver contacts in both versions. The original result files keep the wording from earlier runs. See the [terminal captures](evidence/terminal/) and [updated interface](evidence/screens/).
 
 [Original code and questions](https://github.com/CodeJediX/fern-student-support/tree/77670d540da08060786e1d092c87ffdf2b17b887) · [Local replies](evidence/independent.csv) · [Browser results](evidence/browser.json) · [Retest records](evidence/retest/) · [Graph and outage checks](evidence/retest/integration.txt)
 
@@ -162,7 +162,7 @@ The first command creates `results.json` for [audit.py](audit.py). The audit rem
 
 ## Support contacts
 
-The guidance notes describe UBC Vancouver. The chat also displays separate contacts for Sri Lanka. For an emergency in Sri Lanka, call [1990 Suwa Seriya](https://www.1990.lk/faq/) for an ambulance or [119 for police](https://police.lk/police-emergency/?lang=en). The National Mental Health Helpline is [1926](tel:1926?oai_link_source=model_response_hotline). Fern cannot contact these services for you.
+The [urgent reply](evidence/screens/safety.png) and the page footer show contacts for Sri Lanka and Vancouver. In Sri Lanka, call [1990 Suwa Seriya](https://www.1990.lk/faq/) for an ambulance or [119 for police](https://police.lk/police-emergency/?lang=en). For mental health support, call 1926, the [National Mental Health Helpline](https://nimh.health.gov.lk/). Fern cannot contact these services for you.
 
 ## Privacy and project credits
 
@@ -172,4 +172,8 @@ The notes summarise public material from UBC Student Services and the Chapman Le
 
 The tests used fictional cases. No student records or personal counselling records were used.
 
-**AI use in this coursework** · AI assistance was used. [Confirm the scope of assistance and the required wording under the module’s academic integrity rules before submission.]
+**AI use in this coursework**
+
+OpenAI Codex generated the implementation, test cases, analysis and report at my request. A separate AI agent wrote the 24 independent questions. An AI assessor reviewed the replies.
+
+I reviewed the draft and flagged the missing Sri Lankan contacts in the urgent reply. I also identified the unfinished disclosure and requested corrections to the links and appendices.

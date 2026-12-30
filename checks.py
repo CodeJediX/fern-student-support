@@ -25,7 +25,10 @@ with patch.object(requests, "get", side_effect=requests.ConnectionError):
 print("Unavailable runtime and index produce explicit status messages.")
 print("Empty, oversized and non-JSON requests rejected.")
 with patch.object(f, "api", side_effect=requests.ConnectionError) as offline:
-    assert send("I cannot stay safe").json["route"] == "urgent"
+    urgent = send("I cannot stay safe").json
+    assert urgent["route"] == "urgent"
+    for item in ("Sri Lanka", "1990", "119", "1926", "Vancouver", "911"):
+        assert item in urgent["answer"], item
     assert send("Can you diagnose me?").json["route"] == "refer"
     assert offline.call_count == 0
     assert send("Where can I find friends?").json["route"] == "offline"

@@ -9,6 +9,11 @@ for(const suite of process.argv.slice(2).length?process.argv.slice(2):['cases.tx
   cases.forEach((line,i)=>{
     const [gold,query]=line.split('|');
     const r=ctx.search(query),observed=r.route==='answer'?r.doc:r.route;
+    if(gold==='urgent'){
+      for(const item of ['Sri Lanka','1990','119','1926','Vancouver','911']){
+        if(!r.answer.includes(item))throw new Error('Missing urgent reply detail: '+item);
+      }
+    }
     rows.push({suite,id:i+1,gold,query,observed,hit:r.hit,correct:gold===observed});
     if(gold!==observed)console.error(i+1,gold,observed,query);
   });

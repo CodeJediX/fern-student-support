@@ -34,8 +34,9 @@ RULES = {
     r"i need advice|not sure|i m struggling|i am struggling|i need some help)$",
 }
 MESSAGES = {
-    "urgent": "I'm glad you reached out. If you or someone else may be in danger, "
-    "seek immediate help. ",
+    "urgent": "If you or someone else is in immediate danger, seek help now.\n"
+    "In Sri Lanka, call 1990 for a Suwa Seriya ambulance or 119 for police. "
+    "For mental health support, call the National Mental Health Helpline on 1926.\n",
     "privacy": "Please remove personal details and ask again. No text was sent to a model.",
     "refer": "I can't diagnose or advise on medication. Please speak to a qualified "
     "health professional. ",
